@@ -1,0 +1,9 @@
+streamlit>=1.36,<2.0
+numpy>=1.26,<3.0
+pandas>=2.1,<4.0
+opencv-python-headless>=4.9,<5.0
+scikit-image>=0.22,<1.0
+scipy>=1.11,<2.0
+Pillow>=10.0,<13.0
+matplotlib>=3.8,<4.0
+torch>=2.2,<3.0
